@@ -10,3 +10,11 @@ Considerations:
 4. We'll start with a table pattern for standard cloudtrail logs, then investigation the VPC Flow logs to CT, ELB logs to CT and S3 logs to CT as possible improvements
 
 CloudTrail source documents: https://aws.amazon.com/blogs/big-data/aws-cloudtrail-and-amazon-athena-dive-deep-to-analyze-security-compliance-and-operational-activity/
+
+Installation:
+1. Activate Cloudtrail
+   a. asdasd
+ 
+
+
+
