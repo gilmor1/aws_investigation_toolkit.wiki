@@ -13,8 +13,21 @@ CloudTrail source documents: https://aws.amazon.com/blogs/big-data/aws-cloudtrai
 
 Installation:
 1. Activate Cloudtrail
-   a. asdasd
- 
+    1. Trail Name: "investigation_toolkit"
+    2. Apply trail to all regions: Yes
+    3. Management Events, Read/Write events: All
+    4. Data events: N/A, we don't support these (yet....)
+    5. Storage Location, Create a new S3 bucket: Yes
+    6. Storage Location, S3 bucket: "investigation_toolkit"
+    7. Storage Location, Advanced, Enable log file validation: No
+2. Setting up Athena
+    1. Database: Create new database
+    2. Database name: "investigation_toolkit_database"
+    3. Add table: "investigation_toolkit_table"
+    4. 
+
+
+
 
 
 
